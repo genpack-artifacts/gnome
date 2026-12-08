@@ -217,6 +217,7 @@
             ],
             use: {
                 "media-video/ffmpeg": "amf v4l x264 x265 opus srt vaapi nvenc opencl qsv CPU_FLAGS_X86: avx avx2 fma3 fma4 sse3 sse4_1 sse4_2 ssse3",
+                "virtual/amdgpu-pro-amf": "AMDGPU_TARGETS: gfx1103 gfx1200 gfx1201",
                 "media-video/ffmpeg-compat": "amf v4l x265 opus srt vaapi nvenc opencl CPU_FLAGS_X86: avx avx2 fma3 fma4 sse3 sse4_1 sse4_2 ssse3",
             },
             "services": ["snapd"]
