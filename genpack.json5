@@ -46,6 +46,7 @@
         "dev-python/aiohttp",
         "dev-python/aiosqlite",
         "dev-python/keyutils",
+        "app-admin/keepassxc",
         "sys-fs/exfatprogs",
         "media-gfx/gimp",
         "dev-vcs/git",
