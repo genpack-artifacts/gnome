@@ -106,6 +106,7 @@
         "media-video/vlc": null, // for vlc-4.0.0_pre20260625
         "net-misc/magic-wormhole-rust": null,
         "media-video/srs": null, // ~amd64
+        "app-backup/borgbackup": null,
         // gnome
         ">=net-misc/gnome-remote-desktop-50.2": null,
         // obs-studio
